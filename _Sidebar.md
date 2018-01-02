@@ -1,2 +1,2 @@
 * navigation
-** home
+** mainpage|mainpage
